@@ -1,12 +1,13 @@
 import Link from "next/link";
 import type { AnchorHTMLAttributes, ReactNode } from "react";
 
-type ButtonVariant = "primary" | "secondary" | "action";
+type ButtonVariant = "primary" | "secondary" | "action" | "actionCompact";
 
 const variantClasses: Record<ButtonVariant, string> = {
   primary: "border-red bg-red text-cream hover:bg-orange",
   secondary: "border-teal bg-ink text-cream hover:bg-teal hover:text-ink",
   action: "border-ink bg-cream text-ink hover:bg-yellow",
+  actionCompact: "border-ink bg-cream text-ink hover:bg-yellow px-6",
 };
 
 export function ButtonLink({

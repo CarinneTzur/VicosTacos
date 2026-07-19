@@ -41,6 +41,7 @@ export const es = {
     intro: "Una troca de comida callejera con sabor intenso, servicio amable y arte que se distingue desde lejos.",
     body: [
       "Vico's Tacos nacio del amor por la comida callejera llena de sabor, la buena compania y la energia de una taqueria nocturna. Cada platillo se prepara con ingredientes frescos y sabores inspirados en la comida que amamos.",
+      "Vico no es solo un nombre. Viene de la palabra latina vicus, con el sentido de pueblo, calle y vecindario. Ese significado es el comienzo de la historia: lo que Vico llego a ser para su propia comunidad.",
       "Llevamos esa experiencia a Alpharetta con tacos, tortas, burritos, quesadillas y especialidades hechas para compartir.",
     ],
     valuesTitle: "Lo Que Nos Mueve",

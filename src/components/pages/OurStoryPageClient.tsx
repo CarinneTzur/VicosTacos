@@ -1,12 +1,27 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, CalendarDays } from "lucide-react";
 import { business } from "@/content/business";
 import { useLanguage } from "@/context/LanguageContext";
 import { ButtonLink } from "@/components/Buttons";
-import { DecorativePanel } from "@/components/DecorativePanel";
 import { SectionHeading } from "@/components/SectionHeading";
+
+function StoryParagraph({ text }: { text: string }) {
+  const parts = text.split("_vicus_");
+
+  if (parts.length === 1) {
+    return <>{text}</>;
+  }
+
+  return (
+    <>
+      {parts[0]}
+      <em>vicus</em>
+      {parts[1]}
+    </>
+  );
+}
 
 export default function OurStoryPage() {
   const { t } = useLanguage();
@@ -23,20 +38,26 @@ export default function OurStoryPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-9 text-cream/86">{t.story.intro}</p>
           </div>
-          <div className="relative min-h-[300px]">
-            <Image src={business.images.wrestlerOne} alt="Luchador artwork" fill className="object-contain drop-shadow-2xl" />
+          <div className="relative min-h-[320px] sm:min-h-[420px]">
+            <Image
+              src={business.images.ourStory}
+              alt="Vico's Tacos skull and luchador taco artwork"
+              fill
+              priority
+              sizes="(min-width: 1024px) 40vw, 100vw"
+              className="object-contain drop-shadow-2xl"
+            />
           </div>
         </div>
         <div className="hand-divider mt-14" />
       </section>
 
-      <section className="mx-auto grid max-w-7xl gap-8 px-4 py-16 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:px-8">
-        <DecorativePanel image={business.images.skull}>
-          <Image src={business.images.logo} alt="Vico's Tacos" width={380} height={190} className="mx-auto" />
-        </DecorativePanel>
-        <div className="space-y-6 text-lg leading-9 text-cream/86">
+      <section className="mx-auto max-w-5xl px-4 pb-10 pt-16 sm:px-6 sm:pb-12 lg:px-8">
+        <div className="space-y-6 text-xl font-medium leading-9 text-ink/82 sm:text-2xl sm:leading-10">
           {t.story.body.map((paragraph) => (
-            <p key={paragraph}>{paragraph}</p>
+            <p key={paragraph}>
+              <StoryParagraph text={paragraph} />
+            </p>
           ))}
         </div>
       </section>
@@ -48,7 +69,7 @@ export default function OurStoryPage() {
             {t.story.values.map((value, index) => (
               <div key={value} className="border-2 border-ink bg-cream p-5">
                 <p className="text-sm font-black text-red">0{index + 1}</p>
-                <h3 className="mt-3 font-display text-2xl font-black uppercase">{value}</h3>
+                <h3 className="mt-3 font-display text-2xl font-normal uppercase text-ink">{value}</h3>
               </div>
             ))}
           </div>
@@ -56,8 +77,8 @@ export default function OurStoryPage() {
       </section>
 
       <section className="mx-auto grid max-w-7xl gap-8 px-4 py-16 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
-        <div className="relative min-h-[360px] overflow-hidden border-2 border-red">
-          <Image src={business.images.truck} alt="Vico's Tacos food truck wrap artwork" fill className="object-cover" />
+        <div className="relative min-h-[360px] overflow-hidden">
+          <Image src={business.images.truck} alt="Vico's Tacos food truck wrap artwork" fill className="object-contain drop-shadow-2xl" />
         </div>
         <div className="self-center">
           <SectionHeading title={t.story.truckTitle} copy={t.story.truckCopy} />
@@ -66,7 +87,10 @@ export default function OurStoryPage() {
               {t.common.viewMenu}
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </ButtonLink>
-            <ButtonLink href="/book-us" variant="action">{t.common.bookTruck}</ButtonLink>
+            <ButtonLink href="/book-us" variant="actionCompact">
+              <CalendarDays className="h-5 w-5" aria-hidden="true" />
+              {t.common.bookTruck}
+            </ButtonLink>
           </div>
         </div>
       </section>

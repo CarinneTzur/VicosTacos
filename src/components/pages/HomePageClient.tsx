@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowRight, MapPin } from "lucide-react";
+import { ArrowRight, CalendarDays, MapPin } from "lucide-react";
 import { business } from "@/content/business";
 import { menuItems } from "@/content/menu";
 import { useLanguage } from "@/context/LanguageContext";
@@ -42,7 +42,8 @@ export default function Home() {
               <ButtonLink href="#find-the-truck" variant="secondary">
                 {t.home.findTitle}
               </ButtonLink>
-              <ButtonLink href="/book-us" variant="action">
+              <ButtonLink href="/book-us" variant="actionCompact">
+                <CalendarDays className="h-5 w-5" aria-hidden="true" />
                 {t.common.bookTruck}
               </ButtonLink>
             </div>
@@ -69,8 +70,8 @@ export default function Home() {
 
       <section className="bg-cream py-16 text-ink">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:px-8">
-          <div className="relative min-h-[320px] overflow-hidden border-2 border-ink">
-            <Image src={business.images.truck} alt="Vico's Tacos food truck artwork" fill className="object-cover" />
+          <div className="relative min-h-[320px] overflow-hidden">
+            <Image src={business.images.wrestlers} alt="Vico's Tacos luchador artwork" fill className="object-contain p-4" />
           </div>
           <div className="self-center">
             <p className="mb-3 text-sm font-black uppercase tracking-wide text-red">{"Vico's Tacos"}</p>
@@ -80,18 +81,19 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="find-the-truck" className="scroll-mt-28 mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <section id="find-the-truck" className="scroll-mt-28 mx-auto max-w-7xl px-4 pb-8 pt-16 sm:px-6 sm:py-16 lg:px-8">
         <SectionHeading title={t.home.findTitle} />
         <div className="mt-8">
           <LocationCard />
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-7xl gap-8 px-4 pb-16 sm:px-6 lg:grid-cols-[1fr_0.8fr] lg:px-8">
+      <section className="mx-auto grid max-w-7xl gap-6 px-4 pb-16 sm:gap-8 sm:px-6 lg:grid-cols-[1fr_0.8fr] lg:px-8">
         <DecorativePanel image={business.images.wrestlers}>
           <SectionHeading title={t.home.bookTitle} copy={t.home.bookCopy} tone="dark" titleFont="accent" />
           <div className="mt-8">
-            <ButtonLink href="/book-us" variant="action">
+            <ButtonLink href="/book-us" variant="actionCompact" className="text-lg !font-black">
+              <CalendarDays className="h-5 w-5" aria-hidden="true" />
               {t.common.bookTruck}
             </ButtonLink>
           </div>

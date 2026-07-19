@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Bungee, Rye } from "next/font/google";
+import { Archivo, Bungee, Rye } from "next/font/google";
 import "./globals.css";
 import { business } from "@/content/business";
 import { Footer } from "@/components/Footer";
@@ -22,6 +22,12 @@ const rye = Rye({
   subsets: ["latin"],
   weight: "400",
   variable: "--font-rye",
+  display: "swap",
+});
+
+const archivo = Archivo({
+  subsets: ["latin"],
+  variable: "--font-archivo",
   display: "swap",
 });
 
@@ -75,7 +81,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${bungee.variable} ${rye.variable}`}>
+    <html lang="en" className={`${bungee.variable} ${rye.variable} ${archivo.variable}`}>
       <body>
         <LanguageProvider>
           <SkipLink />

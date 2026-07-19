@@ -11,6 +11,7 @@
   --color-green: #73b44a;
   --font-display: var(--font-bungee), Impact, "Arial Black", sans-serif;
   --font-accent: var(--font-rye), Georgia, serif;
+  --font-body: var(--font-archivo), Arial, Helvetica, sans-serif;
   --shadow-poster: none;
 }
 
@@ -32,7 +33,7 @@ body {
     linear-gradient(135deg, #fff3d0 0%, #fff6da 58%, #f1dfb2 100%);
   background-size: 36px 36px, auto;
   color: #140d28;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
 }
 
 button,

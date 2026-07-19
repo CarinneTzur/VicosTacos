@@ -40,8 +40,9 @@ export const en = {
     heading: "Our Story",
     intro: "A street-food truck with bold flavor, warm service, and artwork you can spot from down the road.",
     body: [
-      "Vico's Tacos was built around a love for bold street food, welcoming people, and the energy of a late-night taco stand. Every item is prepared with fresh ingredients and flavors inspired by the food we love.",
-      "We bring that experience to Alpharetta through tacos, tortas, burritos, quesadillas, and specialty dishes made to be shared.",
+      "Vico's Tacos was built from a love of bold street food, good people, and the energy of a late-night taco stand. Every dish is prepared with fresh ingredients and the flavors that inspired us from the beginning.",
+      "Vico is more than a name. Rooted in the Latin word _vicus_, meaning village, street, or neighborhood, it represents community and the people who make a place feel like home. That idea is at the heart of Vico's story and the role he grew into within his own neighborhood. That sense of community reflects what Vico's Tacos is all about: bringing people together over fresh food and bold flavor.",
+      "Today, we bring that same spirit to Alpharetta through tacos, tortas, burritos, quesadillas, and specialty dishes made to be shared.",
     ],
     valuesTitle: "What We Stand For",
     values: ["Fresh ingredients", "Bold flavor", "Welcoming service", "Authentic street-food energy"],
