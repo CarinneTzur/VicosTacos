@@ -21,34 +21,34 @@ export default function Home() {
       <section className="relative overflow-hidden border-b-2 border-red">
         <Image src={business.images.backgroundOne} alt="" fill priority className="object-cover opacity-[0.18]" />
         <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/88 to-navy/92" />
-        <div className="relative mx-auto grid min-h-[calc(100vh-88px)] max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1fr_0.9fr] lg:px-8">
-          <div>
-            <p className="font-accent mb-4 inline-flex border-2 border-teal px-4 py-2 text-lg uppercase text-teal">
+        <div className="relative mx-auto grid min-h-[calc(100svh-88px)] w-full max-w-7xl items-center gap-8 px-4 py-10 sm:gap-10 sm:px-6 sm:py-12 lg:grid-cols-[1fr_0.9fr] lg:px-8">
+          <div className="min-w-0">
+            <p className="font-accent mb-4 inline-flex max-w-full border-2 border-teal px-3 py-2 text-base uppercase leading-tight text-teal sm:px-4 sm:text-lg">
               {t.home.eyebrow}
             </p>
-            <Image src={business.images.logo} alt="Vico's Tacos" width={760} height={380} priority className="mb-7 w-full max-w-2xl" />
-            <h1 className="font-display text-5xl font-black uppercase leading-none text-cream text-shadow-red sm:text-7xl">
+            <Image src={business.images.logo} alt="Vico's Tacos" width={760} height={380} priority className="mb-6 h-auto w-full max-w-[22rem] sm:mb-7 sm:max-w-2xl" />
+            <h1 className="font-display max-w-full break-words text-[2.65rem] font-black uppercase leading-none text-cream text-shadow-red sm:text-7xl">
               {t.home.heading}
             </h1>
-            <p className="mt-6 max-w-2xl text-xl leading-9 text-cream/86">{t.home.intro}</p>
+            <p className="mt-6 max-w-2xl text-lg leading-8 text-cream/86 sm:text-xl sm:leading-9">{t.home.intro}</p>
             <div className="mt-6">
               <RatingBadge />
             </div>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href="/menu">
+              <ButtonLink href="/menu" className="w-full sm:w-auto">
                 {t.common.viewMenu}
                 <ArrowRight className="h-5 w-5" aria-hidden="true" />
               </ButtonLink>
-              <ButtonLink href="#find-the-truck" variant="secondary">
+              <ButtonLink href="#find-the-truck" variant="secondary" className="w-full sm:w-auto">
                 {t.home.findTitle}
               </ButtonLink>
-              <ButtonLink href="/book-us" variant="actionCompact">
+              <ButtonLink href="/book-us" variant="actionCompact" className="w-full sm:w-auto">
                 <CalendarDays className="h-5 w-5" aria-hidden="true" />
                 {t.common.bookTruck}
               </ButtonLink>
             </div>
           </div>
-          <div className="relative min-h-[360px]">
+          <div className="relative mx-auto min-h-[260px] w-full max-w-[22rem] sm:min-h-[360px] sm:max-w-none">
             <Image src={business.images.truck} alt="Vico's Tacos food truck" fill priority className="object-contain drop-shadow-2xl" />
             <Image src={business.images.skull} alt="" width={150} height={150} className="absolute -right-3 top-4 hidden rotate-12 opacity-85 sm:block" />
           </div>

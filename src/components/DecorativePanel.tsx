@@ -17,7 +17,7 @@ export function DecorativePanel({
         alt=""
         width={180}
         height={180}
-        className="pointer-events-none absolute -right-8 -top-8 h-32 w-32 rotate-12 object-contain opacity-20"
+        className="pointer-events-none absolute right-2 top-2 h-24 w-24 rotate-12 object-contain opacity-20 sm:-right-8 sm:-top-8 sm:h-32 sm:w-32"
       />
       <div className="relative z-10">{children}</div>
     </div>

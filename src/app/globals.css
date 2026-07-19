@@ -204,6 +204,7 @@ img {
 .rating-badge {
   display: inline-flex;
   align-items: center;
+  max-width: 100%;
   gap: 0.8rem;
   border: 2px solid rgba(255, 243, 208, 0.82);
   background: rgba(20, 13, 40, 0.72);
